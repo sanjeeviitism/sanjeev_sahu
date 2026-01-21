@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Guidance | Prof. Sanjeev Anand Sahu</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* ===== NAVBAR ===== */
+       .navbar {
+            position:sticky;
+            top: 0;
+            z-index: 1000;
+            background: linear-gradient(90deg, #002244, #004488);
+            padding: 14px 30px;
+            display: flex;
+            gap: 25px;
+            align-items: center;
+        }
+
+        .navbar .title {
+            color: #fff;
+            font-size: 22px;
+            font-weight: bold;
+            margin-right: auto;   /* 👈 KEY LINE */
+        }
+
+        .navbar a {
+            position: relative;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 12px;
+            transition: all 0.3s ease;
+            border-radius: 6px;
+        }
+
+        .navbar a:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateY(-4px) scale(1.05);
+            box-shadow: 0 0 12px rgba(255, 255, 255, 0.6);
+        }
+
+        .navbar a::after {
+            content: "";
+            position: relative;
+            left: 0;
+            bottom: 0;
+            width: 0%;
+            height: 2px;
+            background: #ffd700;
+            transition: width 0.3s ease;
+        }
+
+        .navbar a:hover::after {
+            width: 100%;
+        }
+
+
+        .guidance-container {
+            max-width: 1200px;
+            margin: 40px auto;
+            background: #ffffff;
+            padding: 35px 40px;
+            border-radius: 6px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+        }
+
+        .guidance-container h1 {
+            text-align: center;
+            margin-top: 0;
+            color: #0b3c5d;
+        }
+
+        .summary {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin: 25px 0 40px 0;
+            flex-wrap: wrap;
+        }
+
+        .summary-box {
+            background: #fff8d6;
+            border: 1px solid #e2d48a;
+            padding: 15px 25px;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        h2 {
+            margin-top: 40px;
+            color: #003366;
+            border-bottom: 2px solid #d4c06a;
+            padding-bottom: 6px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            font-size: 15px;
+        }
+
+        th,
+        td {
+            border: 1px solid #cccccc;
+            padding: 10px;
+            vertical-align: top;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f2f2f2;
+            text-align: center;
+        }
+
+        td:nth-child(1),
+        td:nth-child(4),
+        td:nth-child(5) {
+            text-align: center;
+            white-space: nowrap;
+        }
+
+        @media (max-width: 900px) {
+            table {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <div class="navbar">
+        <div class="title">Prof. Sanjeev Anand Sahu</div>
+        <a href="index.html">Home</a>
+        <a href="publications.html">Publications</a>
+        <a href="projects.html">Projects</a>
+        <a href="activities.html">Activities</a>
+        <a href="guidance.html">Guidance</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+
+    <div class="guidance-container">
+
+        <h1>Guidance</h1>
+
+        <div class="summary">
+            <div class="summary-box">Ph.D. Awarded: 16</div>
+            <div class="summary-box">Ph.D. Registered & Ongoing: 04</div>
+        </div>
+
+        <!-- ================= Ph.D. Awarded ================= -->
+        <h2>Ph.D. Students (Awarded)</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>S.N.</th>
+                    <th>Student’s Name</th>
+                    <th>Title of Ph.D. Thesis</th>
+                    <th>Date of Ph.D. Viva</th>
+                </tr>
+            </thead>
+            <tbody>
+
+                <tr>
+                    <td>1</td>
+                    <td>Pradeep Kumar Saroj</td>
+                    <td>Theoretical Study of Seismic Waves in Layered Elastic Media</td>
+                    <td>15.03.2016</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Nirmala Kumari</td>
+                    <td>The Study of Seismic Waves in Layered Media</td>
+                    <td>16.09.2016</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Mita Chatterjee</td>
+                    <td>Theoretical Study of Seismic Wave Propagation in Anisotropic Media</td>
+                    <td>26.04.2016</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Brijendra Paswan</td>
+                    <td>Some Problems of Seismic Waves in Anisotropic Media</td>
+                    <td>13.07.2017</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Soniya Chaudhary</td>
+                    <td>Study of Seismic Wave Behavior in Elastic Media</td>
+                    <td>20.08.2018</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>Manoj Kumar Singh</td>
+                    <td>Propagation of Elastic Waves in Solids</td>
+                    <td>03.01.2019</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>Subhashis Karmakar</td>
+                    <td>Characterization of Plane Wave and Polarized Shear Waves in Highly Anisotropic and Piezoelectric
+                        Medium with or without Thermal Effect</td>
+                    <td>29.07.2022</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>Nidhi Dewangan</td>
+                    <td>Propagation of Seismic Waves in Anisotropic Media</td>
+                    <td>16.01.2019</td>
+                </tr>
+                <tr>
+                    <td>9</td>
+                    <td>Kamlesh Kumar Pankaj</td>
+                    <td>Dynamics of Polarised Seismic Waves (Love-type and Torsional Waves) in Pre-stressed Stratified
+                        Media with Distinct Interfacial Conditions</td>
+                    <td>07.11.2019</td>
+                </tr>
+                <tr>
+                    <td>10</td>
+                    <td>Abhinav Singhal</td>
+                    <td>Analysis of Seismic Wave Transference in Layered Elastic Structures Including Piezo-composites
+                        with Distinct Interfacial Conditions</td>
+                    <td>30.01.2020</td>
+                </tr>
+                <tr>
+                    <td>11</td>
+                    <td>Juhi Baroi</td>
+                    <td>Transference Characteristics of Polarized Shear, Love-type and Bleustein–Gulyaev Waves in
+                        Elastic Composite Structures Involving Piezoelectric or Piezomagnetic Materials</td>
+                    <td>17.05.2021</td>
+                </tr>
+                <tr>
+                    <td>12</td>
+                    <td>Sonali Mondal</td>
+                    <td>Transference and Scattering Phenomenon of Surface and Quasi-plane Waves in Anisotropic
+                        Composites with or without Piezoelectric/Piezomagnetic Effects</td>
+                    <td>12.11.2021</td>
+                </tr>
+                <tr>
+                    <td>13</td>
+                    <td>Suman Goyal</td>
+                    <td>Dynamics of Surface and Quasi-P Waves in Anisotropic Composite Structures Involving
+                        Piezomagnetic, Functionally Graded, Thermoelastic and Viscoelastic Materials</td>
+                    <td>10.05.2022</td>
+                </tr>
+                <tr>
+                    <td>14</td>
+                    <td>Shreeta Kumari</td>
+                    <td>Stoneley and Shear Waves in Continuum Composites with Interfacial Peculiarities</td>
+                    <td>01.11.2022</td>
+                </tr>
+                <tr>
+                    <td>15</td>
+                    <td>Sonal Nirwal</td>
+                    <td>Characterization of Waves (Surface and Quasi-P Waves) in Piezo-composite Structures with
+                        Functional Grading and Flexoelectricity</td>
+                    <td>20.07.2022</td>
+                </tr>
+                <tr>
+                    <td>16</td>
+                    <td>Mahargha Biswas</td>
+                    <td>Study of Wave Transference and Scattering Phenomenon in Piezo-composite Structures with Distinct
+                        Interfacial Conditions</td>
+                    <td>22.01.2025</td>
+                </tr>
+
+            </tbody>
+        </table>
+
+        <!-- ================= Ph.D. Ongoing ================= -->
+        <h2>Ph.D. Students (Registered & Ongoing)</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>S.N.</th>
+                    <th>Student’s Name</th>
+                    <th>Admission No.</th>
+                    <th>Title of Ph.D. Thesis</th>
+                    <th>Date of Joining</th>
+                </tr>
+            </thead>
+            <tbody>
+
+                <tr>
+                    <td>1</td>
+                    <td>Shreya Shukla</td>
+                    <td>21DR0173</td>
+                    <td>Characteristics of Mechanical Waves in Smart Composite Materials with Piezoelectrical and
+                        Piezomagnetic Effects</td>
+                    <td>13.08.2021</td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>Kirti</td>
+                    <td>22DR0111</td>
+                    <td>Dynamics of Mechanical Waves in Smart Composite Structures under Thermal, Electrical and
+                        Magnetic Influences</td>
+                    <td>08.08.2022</td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>Dusmant Nayek</td>
+                    <td>22DR0079</td>
+                    <td>Analytical Modeling of Mechanical Waves in Highly Anisotropic Medium under Piezoelectric and
+                        Piezomagnetic Effects</td>
+                    <td>08.08.2022</td>
+                </tr>
+
+                <tr>
+                    <td>4</td>
+                    <td>Yashika Bhiraniya</td>
+                    <td>23DR0205</td>
+                    <td>Dynamics of Mechanical Waves in Layered Composite Structures under Piezoelectric and
+                        Piezomagnetic Effects</td>
+                    <td>18.07.2023</td>
+                </tr>
+
+            </tbody>
+        </table>
+
+    </div>
+
+    <footer>
+        © 2026 Prof. Sanjeev Anand Sahu | IIT(ISM) Dhanbad
+    </footer>
+
+</body>
+
+</html>

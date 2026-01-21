@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Activities</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #fff9db;
+      margin: 0
+    }
+
+     /* ===== NAVBAR ===== */
+        .navbar {
+            position:sticky;
+            top: 0;
+            z-index: 1000;
+            background: linear-gradient(90deg, #002244, #004488);
+            padding: 14px 30px;
+            display: flex;
+            gap: 25px;
+            align-items: center;
+        }
+
+        .navbar .title {
+            color: #fff;
+            font-size: 22px;
+            font-weight: bold;
+            margin-right: auto;   /* 👈 KEY LINE */
+        }
+
+        .navbar a {
+            position: relative;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 12px;
+            transition: all 0.3s ease;
+            border-radius: 6px;
+        }
+
+        .navbar a:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateY(-4px) scale(1.05);
+            box-shadow: 0 0 12px rgba(255, 255, 255, 0.6);
+        }
+
+        .navbar a::after {
+            content: "";
+            position: relative;
+            left: 0;
+            bottom: 0;
+            width: 0%;
+            height: 2px;
+            background: #ffd700;
+            transition: width 0.3s ease;
+        }
+
+        .navbar a:hover::after {
+            width: 100%;
+        }
+
+    .container {
+      max-width: 1200px;
+      margin: 40px auto 120px;
+      background: #fff;
+      padding: 35px;
+      border-radius: 6px
+    }
+
+    h1 {
+      text-align: center;
+      color: #0b3c5d
+    }
+
+    h2 {
+      cursor: pointer;
+      background: #f5eaa3;
+      padding: 10px;
+      border-radius: 4px
+    }
+
+    .section {
+      display: none;
+      padding: 15px 10px
+    }
+
+    .badge {
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-size: 13px;
+      color: #fff
+    }
+
+    .pi {
+      background: #2e7d32
+    }
+
+    .copi {
+      background: #1565c0
+    }
+
+    footer {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      background: #003366;
+      color: #fff;
+      text-align: center;
+      padding: 10px
+    }
+  </style>
+  <script>
+    function toggleSection(id) {
+      const el = document.getElementById(id);
+      el.style.display = el.style.display === "none" ? "block" : "none";
+    }
+  </script>
+</head>
+
+<body>
+    <!-- NAVBAR -->
+  <div class="navbar">
+    <div class="title">Prof. Sanjeev Anand Sahu</div>
+    <a href="index.html">Home</a>
+    <a href="publications.html">Publications</a>
+    <a href="projects.html">Projects</a>
+    <a href="activities.html">Activities</a>
+    <a href="guidance.html">Guidance</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <div class="container">
+    <h1>Academic & Professional Activities</h1>
+
+    <h2 onclick="toggleSection('a1')">Scientific Memberships</h2>
+    <div id="a1" class="section">
+      <ul>
+        <li>SIAM, USA</li>
+        <li>Indian Science Congress</li>
+        <li>Von Karman Society</li>
+        <li>IAPS</li>
+      </ul>
+    </div>
+
+    <h2 onclick="toggleSection('a2')">Administrative Roles</h2>
+    <div id="a2" class="section">
+      <ul>
+        <li>Associate Dean</li>
+        <li>Head – Centre of Societal Mission</li>
+        <li>Faculty Advisor – SIAM</li>
+      </ul>
+    </div>
+
+    <h2 onclick="toggleSection('a3')">Conferences Organized</h2>
+    <div id="a3" class="section">
+      <ul>
+        <li>MAS-2024</li>
+        <li>MAS-2019</li>
+        <li>WMVC-2015</li>
+      </ul>
+    </div>
+  </div>
+  <footer>© 2026 Prof. Sanjeev Anand Sahu | IIT(ISM) Dhanbad</footer>
+</body>
+
+</html>

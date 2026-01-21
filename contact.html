@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact | Prof. Sanjeev Anand Sahu</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fff9db;
+    color: #333;
+}
+
+ /* ===== NAVBAR ===== */
+        .navbar {
+            position:sticky;
+            top: 0;
+            z-index: 1000;
+            background: linear-gradient(90deg, #002244, #004488);
+            padding: 14px 30px;
+            display: flex;
+            gap: 25px;
+            align-items: center;
+        }
+
+        .navbar .title {
+            color: #fff;
+            font-size: 22px;
+            font-weight: bold;
+            margin-right: auto;   /* 👈 KEY LINE */
+        }
+
+        .navbar a {
+            position: relative;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 12px;
+            transition: all 0.3s ease;
+            border-radius: 6px;
+        }
+
+        .navbar a:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateY(-4px) scale(1.05);
+            box-shadow: 0 0 12px rgba(255, 255, 255, 0.6);
+        }
+
+        .navbar a::after {
+            content: "";
+            position: relative;
+            left: 0;
+            bottom: 0;
+            width: 0%;
+            height: 2px;
+            background: #ffd700;
+            transition: width 0.3s ease;
+        }
+
+        .navbar a:hover::after {
+            width: 100%;
+        }
+
+
+/* MAIN CONTENT */
+.container {
+    max-width: 900px;
+    margin: 40px auto 100px;
+    background: #ffffff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #003366;
+    margin-top: 0;
+}
+
+.contact-info {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-top: 25px;
+}
+
+.contact-info strong {
+    color: #0b3c5d;
+}
+
+/* FOOTER */
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: #003366;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<!-- NAVBAR -->
+    <div class="navbar">
+        <div class="title">Prof. Sanjeev Anand Sahu</div>
+        <a href="index.html">Home</a>
+        <a href="publications.html">Publications</a>
+        <a href="projects.html">Projects</a>
+        <a href="activities.html">Activities</a>
+        <a href="guidance.html">Guidance</a>
+        <a href="contact.html">Contact</a>
+    </div>
+<div class="container">
+    <h1>Contact Information</h1>
+
+    <div class="contact-info">
+        <p><strong>Name:</strong> Prof. Sanjeev Anand Sahu</p>
+        <p><strong>Designation:</strong> Associate Professor, Mathematics & Computing</p>
+        <p><strong>Institution:</strong> Indian Institute of Technology (ISM) Dhanbad</p>
+        <p><strong>Office Address:</strong><br>
+           Room No. 306, Dept. of Mathematics & Computing,<br>
+           IIT (ISM) Dhanbad – 826004, Jharkhand, India</p>
+
+        <p><strong>Email:</strong><br>
+           <a href="mailto:sanjeev@iitism.ac.in">sanjeev@iitism.ac.in</a><br>
+           <a href="mailto:ism.sanjeev@gmail.com">ism.sanjeev@gmail.com</a></p>
+
+        <p><strong>Phone (Office):</strong> +91-326-2235917</p>
+
+        <p><strong>Research Interests:</strong><br>
+           Electro-elastodynamics &amp; Magneto-elastodynamics, Solid Mechanics (Wave transference in smart materials), Early Earthquake Warning System (Ionospheric Perturbation Analysis) :contentReference[oaicite:1]{index=1}</p>
+    </div>
+</div>
+
+<footer>
+© 2026 Prof. Sanjeev Anand Sahu | IIT (ISM) Dhanbad
+</footer>
+
+</body>
+</html>

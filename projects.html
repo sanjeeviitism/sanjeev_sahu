@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Projects & Activities | Prof. Sanjeev Anand Sahu</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #fff9db;
+      /* pale yellow */
+    }
+
+    /* ---------- NAVBAR ---------- */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: linear-gradient(90deg, #002244, #004488);
+      padding: 14px 30px;
+      display: flex;
+      gap: 25px;
+      align-items: center;
+    }
+
+    .navbar .title {
+      color: #fff;
+      font-size: 22px;
+      font-weight: bold;
+      margin-right: auto;
+      /* 👈 KEY LINE */
+    }
+
+    .navbar a {
+      position: relative;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 8px 12px;
+      transition: all 0.3s ease;
+      border-radius: 6px;
+    }
+
+    .navbar a:hover {
+      background: rgba(255, 255, 255, 0.15);
+      transform: translateY(-4px) scale(1.05);
+      box-shadow: 0 0 12px rgba(255, 255, 255, 0.6);
+    }
+
+    .navbar a::after {
+      content: "";
+      position: relative;
+      left: 0;
+      bottom: 0;
+      width: 0%;
+      height: 2px;
+      background: #ffd700;
+      transition: width 0.3s ease;
+    }
+
+    .navbar a:hover::after {
+      width: 100%;
+    }
+
+
+    /* ---------- MAIN CONTENT ---------- */
+    .container {
+      max-width: 1200px;
+      margin: 40px auto 120px auto;
+      background: #ffffff;
+      padding: 35px 40px;
+      border-radius: 6px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      text-align: center;
+      color: #0b3c5d;
+      margin-top: 0;
+    }
+
+    h2 {
+      margin-top: 40px;
+      color: #003366;
+      border-bottom: 2px solid #e0c85c;
+      padding-bottom: 6px;
+    }
+
+    ul {
+      margin-top: 20px;
+      padding-left: 22px;
+    }
+
+    ul li {
+      margin-bottom: 12px;
+      line-height: 1.5;
+    }
+
+    /* ---------- TABLE ---------- */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      font-size: 15px;
+    }
+
+    th,
+    td {
+      border: 1px solid #cccccc;
+      padding: 10px;
+      vertical-align: top;
+    }
+
+    th {
+      background: #f2f2f2;
+      text-align: center;
+    }
+
+    td:nth-child(1) {
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: #003366;
+      color: #ffffff;
+      text-align: center;
+      padding: 10px 0;
+      font-size: 14px;
+    }
+
+    @media (max-width: 900px) {
+      .container {
+        padding: 25px;
+      }
+
+      table {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <div class="navbar">
+    <div class="title">Prof. Sanjeev Anand Sahu</div>
+    <a href="index.html">Home</a>
+    <a href="publications.html">Publications</a>
+    <a href="projects.html">Projects</a>
+    <a href="activities.html">Activities</a>
+    <a href="guidance.html">Guidance</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="container">
+
+    <h1>Projects & Activities</h1>
+
+    <!-- ================= Sponsored Projects ================= -->
+    <h2>Sponsored Research Projects (Externally Funded)</h2>
+
+    <ul>
+      <li><strong>UGC Project:</strong> “Bioscopy – Towards modern transdisciplinary education and research in
+        microscopy”,
+        <strong>Amount:</strong> ₹1.14 Cr, <strong>Role:</strong> Co-PI, <strong>Duration:</strong> 2025–2028
+      </li>
+
+      <li><strong>DST (SERB):</strong> “Earthquake Early Warning Detection using AI”,
+        <strong>Amount:</strong> ₹6.6 Lakh, <strong>Role:</strong> PI, <strong>Duration:</strong> 2021–2024
+      </li>
+
+      <li><strong>NBHM:</strong> “Mathematical Modelling of Elastic Wave Propagation”,
+        <strong>Amount:</strong> ₹14.38 Lakh, <strong>Role:</strong> Co-PI, <strong>Duration:</strong> 2017–2020
+      </li>
+
+      <li><strong>DST (SERB):</strong> “Surface Wave Propagation in Piezoelectric Material”,
+        <strong>Amount:</strong> ₹15.02 Lakh, <strong>Role:</strong> PI, <strong>Duration:</strong> 2016–2019
+      </li>
+
+      <li><strong>MHRD:</strong> Faculty Development Centre under PMMMNMTT,
+        <strong>Amount:</strong> ₹7.56 Cr, <strong>Role:</strong> Co-PI, <strong>Year:</strong> 2015
+      </li>
+    </ul>
+
+    <!-- ================= Membership ================= -->
+    <h2>Membership of Scientific Societies</h2>
+
+    <ul>
+      <li>Society for Industrial and Applied Mathematics (SIAM), USA</li>
+      <li>Indian Science Congress Association, Kolkata, India</li>
+      <li>Von Karman Society for Advanced Study & Research in Mathematical Sciences, Jalpaiguri, India</li>
+      <li>International Academy of Physical Sciences, Allahabad, India</li>
+    </ul>
+
+    <!-- ================= Academic & Administrative ================= -->
+    <h2>Other Academic and Administrative Activities</h2>
+
+    <ul>
+      <li>Worked as Associate Dean (Rajbhasha Karyanvayan)</li>
+      <li>Head, Centre of Societal Mission, IIT(ISM) Dhanbad (since May 2019)</li>
+      <li>Faculty Advisor, SIAM Student Chapter, IIT(ISM) Dhanbad (since 2015)</li>
+      <li>Worked as Deputy Coordinator, Faculty Development Centre, IIT(ISM) Dhanbad</li>
+      <li>Coordinator, Unnat Bharat Abhiyan (UBA), IIT(ISM) Dhanbad</li>
+      <li>Associate Editor, International Journal of Geophysics (Special Issue: EWPES)</li>
+      <li>In-Charge, Time-Table (Applied Mathematics, IIT(ISM) Dhanbad), 2016–2022</li>
+      <li>Member, Central Time-Table Committee, IIT(ISM) Dhanbad</li>
+    </ul>
+
+    <!-- ================= Conferences ================= -->
+    <h2>Conference / Workshop / Camp Organized</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>S.N.</th>
+          <th>Details</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Nodal Officer (Jharkhand) – Yuva Sangam (Phase-V), Ministry of Education, Oct 2024 – Feb 2025</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>2nd National Conference on Modeling Analysis and Simulation (MAS-2024), June 28–30, 2024 –
+            <strong>Convener</strong></td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>1st National Conference on Modeling Analysis and Simulation (MAS-2019), Dec 2019 – <strong>Organizing
+              Secretary</strong></td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td>Co-Convener, Srijan (2018-19), Cultural Fest of IIT(ISM) Dhanbad</td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td>Free Medical Camp for Adapted Villages under UBA, 03-02-2018 – <strong>Coordinator</strong></td>
+        </tr>
+        <tr>
+          <td>6</td>
+          <td>3-Day Rubik-Cube Workshop, IIT(ISM) Dhanbad, 9–11 Feb 2018 – <strong>Faculty Coordinator</strong></td>
+        </tr>
+        <tr>
+          <td>7</td>
+          <td>Math Quizpiad (4.0)-2018 under SIAM Student Chapter – <strong>Faculty Coordinator</strong></td>
+        </tr>
+        <tr>
+          <td>8</td>
+          <td>1-Week National Training Programme on Mathematica, Dec 2017 – <strong>Coordinator</strong></td>
+        </tr>
+        <tr>
+          <td>9</td>
+          <td>21-Day Refresher Programme on Mathematical Sciences, May–June 2017 – <strong>Coordinator</strong></td>
+        </tr>
+        <tr>
+          <td>10</td>
+          <td>First Orientation Programme for Teachers, Jan 2016 – <strong>Programme Coordinator</strong></td>
+        </tr>
+        <tr>
+          <td>11</td>
+          <td>RASE-2016 Conference, March 28–29, 2016 – <strong>Treasurer</strong></td>
+        </tr>
+        <tr>
+          <td>12</td>
+          <td>7th WMVC-2015 Conference, IIT(ISM) Dhanbad – <strong>Convener</strong></td>
+        </tr>
+        <tr>
+          <td>13</td>
+          <td>Math Quizpiad-1.0, SIAM Student Chapter, 2015 – <strong>Faculty Coordinator</strong></td>
+        </tr>
+        <tr>
+          <td>14</td>
+          <td>Member, National Scientific Committee, 6th WMVC-2014, Siliguri (W.B.)</td>
+        </tr>
+      </tbody>
+    </table>
+
+  </div>
+
+  <footer>
+    © 2026 Prof. Sanjeev Anand Sahu | IIT(ISM) Dhanbad
+  </footer>
+
+</body>
+
+</html>
